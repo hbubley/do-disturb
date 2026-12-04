@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Do Disturb",
+  "version": "0.1.0",
+  "description": "See if your family is free or busy at a glance, straight from their Google Calendars.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA49Ushb/3X5r8e9GPjyoX2U6tQkm6eunzr5LCmNHkzIHv6CMiwuwk449tclZddmXidLA1i/FtSvRCzyOdvTDChDJPG7Bpun3tN3S2Vr+4MswPebU1l4RnDFD5+Ead9I3rG+pFFXPJKouta7d3JHw2DeEtSrXvnVLFjR+XBW5kxb671Levz6P2uQlvQwVTh8rfD0dDo3QqM10bvCXNi8j6cS5YfPX8KQOPdUAiY3xuA/Mty+p3bO3IaguFN10GHqiCtRazib0ytPe4d8H4Hy8daFlvrIitHdb+uHmI3kxp1HkU1vPPsLeyHSUZLfS8na4DIk++vGZGDmeNtbyRjkU+aQIDAQAB",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Do Disturb",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "identity",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "https://oauth2.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "PASTE_YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/calendar.readonly"
+    ]
+  }
+}
